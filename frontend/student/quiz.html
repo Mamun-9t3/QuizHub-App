@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Take Quiz | QuizHub</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">QuizHub</a>
+      <nav class="nav-links">
+        <a href="dashboard.html">Student</a>
+        <a href="../admin/dashboard.html">Admin</a>
+        <a href="../login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1 id="quizTitle"></h1>
+    <p id="qCount" class="muted"></p>
+
+    <p id="quizStatus" class="message" role="status">Loading quiz…</p>
+    <div class="quiz-card d-none">
+      <div id="quizProgress" class="progress" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuenow="0">
+        <div class="progress-bar"></div>
+      </div>
+      <div id="questionContent">
+        <h2 id="qText" tabindex="-1"></h2>
+        <div id="options"></div>
+      </div>
+      <div class="quiz-actions">
+        <button id="prevBtn" class="button secondary">Previous</button>
+        <button id="nextBtn" class="button">Next</button>
+        <button id="submitBtn" class="button danger hidden">Submit Quiz</button>
+      </div>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="../js/session.js"></script>
+  <script src="../js/student.js"></script>
+</body>
+</html>

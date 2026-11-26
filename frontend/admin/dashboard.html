@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | QuizHub</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">QuizHub</a>
+      <nav class="nav-links">
+        <a href="../student/dashboard.html">Student</a>
+        <a href="dashboard.html">Admin</a>
+        <a href="../login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="page-heading">
+      <div>
+        <p class="eyebrow">ADMIN PANEL</p>
+        <h1>Dashboard Overview</h1>
+        <p class="muted">Manage quizzes and see how students are doing.</p>
+      </div>
+      <a class="button" href="create-quiz.html">+ Create Quiz</a>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card"><span>Total quizzes</span><strong id="statTotal">-</strong></div>
+      <div class="stat-card"><span>Published</span><strong id="statPublished">-</strong></div>
+      <div class="stat-card"><span>Total attempts</span><strong id="statAttempts">-</strong></div>
+      <div class="stat-card"><span>Average score</span><strong id="statAverage">-</strong></div>
+    </div>
+    <div id="adminList" class="admin-list"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="../js/session.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

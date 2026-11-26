@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | QuizHub</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">QuizHub</a>
+      <nav class="nav-links">
+        <a href="dashboard.html">Student</a>
+        <a href="../admin/dashboard.html">Admin</a>
+        <a href="../login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="page-heading">
+      <div>
+        <p class="eyebrow">STUDENT</p>
+        <h1>Available Quizzes</h1>
+        <p class="muted">Choose a published quiz and test your knowledge.</p>
+      </div>
+    </div>
+
+    <div id="quizList" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" aria-live="polite">Loading quizzes…</div>
+    <section id="history" class="section d-none">
+      <h2>Your quiz history</h2>
+      <p id="historyStatus" class="muted" role="status">Loading attempts…</p>
+      <div id="historyTable" class="table-responsive table-card d-none">
+        <table class="table align-middle mb-0">
+          <thead><tr><th scope="col">Quiz</th><th scope="col">Score</th><th scope="col">Date</th></tr></thead>
+          <tbody id="historyRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="../js/session.js"></script>
+  <script src="../js/student.js"></script>
+</body>
+</html>
